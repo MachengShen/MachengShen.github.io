@@ -36,3 +36,5 @@ system-evolution-public/*             # DEAD PATH in this repo, same doctrine as
 system-evolution-public/**            # nested files (essays/) under the same shadowed folder; reason as above
 wechat-pain/*                         # 群讨论草案，不进 AI 索引
 worship-origins.html  # owner's personal reading guide (noindex), shared by link only
+
+reports/tokyo-yokohama-dec2026-options/index.html  # private trip-options preview for travelers; noindex; outside intellectual index; link-only share
